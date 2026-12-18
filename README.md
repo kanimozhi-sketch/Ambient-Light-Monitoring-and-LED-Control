@@ -74,3 +74,9 @@ The sensor is read every 500 milliseconds.
 ## 10. Project Outcome
 
 Successfully implemented an ambient light monitoring and automatic LED control system with hysteresis using Arduino Uno.
+
+## 11. Wokwi Simulation
+
+The project was developed and tested using the Wokwi online simulator.
+
+Simulation Link: https://wokwi.com/projects/483728301634419713 
